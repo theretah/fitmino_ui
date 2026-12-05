@@ -9,10 +9,7 @@ export default defineConfig({
   server: {
     watch: { ignored: ["!**/node_modules/**"] },
     open: "/",
-    // https: {
-    //   key: fs.readFileSync(path.resolve(__dirname + "/src/cert", "cert.key")),
-    //   cert: fs.readFileSync(path.resolve(__dirname + "/src/cert", "cert.crt")),
-    // },
+
     proxy: {
       "^/api": {
         // target: "",
