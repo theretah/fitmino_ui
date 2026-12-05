@@ -5,6 +5,7 @@ import { env } from "process";
 
 export default defineConfig({
   plugins: [react(), mkcert()],
+  base: "/fitmino-ui/",
   server: {
     watch: { ignored: ["!**/node_modules/**"] },
     open: "/",
