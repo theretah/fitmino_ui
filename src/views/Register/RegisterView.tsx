@@ -356,13 +356,9 @@ const RegisterView = () => {
                     id="equipment"
                     className={inputClass}
                   >
-                    <option value="BodyweightOnly">
-                      فقط وزن بدن
-                    </option>
+                    <option value="BodyweightOnly">فقط وزن بدن</option>
                     <option value="FullGym">باشگاه کامل</option>
-                    <option value="HomeDumbbells">
-                      دمبل در منزل
-                    </option>
+                    <option value="HomeDumbbells">دمبل در منزل</option>
                   </select>
                 </div>
               </div>
@@ -432,7 +428,7 @@ const RegisterView = () => {
                     {...register("confirmPassword", {
                       required: "پسورد خود را تکرار کنید",
                       validate: (value) =>
-                        value === getValues("Password") ||
+                        value === getValues().password ||
                         "پسورد ها همخوانی ندارند",
                     })}
                     dir="ltr"
