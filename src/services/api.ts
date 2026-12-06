@@ -11,8 +11,6 @@ export const api = axios.create({
   withCredentials: true,
 });
 
-console.log(import.meta.env.VITE_API_BASE_URL);
-
 // ---------- CSRF ----------
 // The token lives in memory only. It is bound to the signed-in identity on the server, so it must be
 // fetched again whenever the identity changes (login, logout, token refresh).
