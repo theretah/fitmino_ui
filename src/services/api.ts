@@ -7,9 +7,11 @@ import axios, {
 // Empty base URL = same origin. In development Vite proxies /api to the backend (see vite.config.ts),
 // so cookies and CSRF work without cross-origin configuration.
 export const api = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL ?? "",
+  baseURL: import.meta.env.VITE_API_BASE_URL,
   withCredentials: true,
 });
+
+console.log(import.meta.env.VITE_API_BASE_URL);
 
 // ---------- CSRF ----------
 // The token lives in memory only. It is bound to the signed-in identity on the server, so it must be
